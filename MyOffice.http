@@ -1,0 +1,6 @@
+@MyOffice_HostAddress = http://localhost:5029
+
+GET {{MyOffice_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
